@@ -8181,7 +8181,8 @@
       "away": 0.3243,
       "method": "Elo + heuristic draw prior (uncalibrated)"
     },
-    "actual": null
+    "actual": "draw",
+    "final_score": "1-1"
   },
   {
     "id": "Soccer \u2014 LaLiga|401882787",
@@ -8203,7 +8204,8 @@
       "away": 0.3148,
       "method": "Elo + heuristic draw prior (uncalibrated)"
     },
-    "actual": null
+    "actual": "draw",
+    "final_score": "1-1"
   },
   {
     "id": "Soccer \u2014 EPL|401879231",
@@ -8225,7 +8227,8 @@
       "away": 0.3231,
       "method": "Elo + heuristic draw prior (uncalibrated)"
     },
-    "actual": null
+    "actual": "away",
+    "final_score": "1-0"
   },
   {
     "id": "Soccer \u2014 EPL|401879230",
@@ -8247,7 +8250,8 @@
       "away": 0.3314,
       "method": "Elo + heuristic draw prior (uncalibrated)"
     },
-    "actual": null
+    "actual": "away",
+    "final_score": "3-2"
   },
   {
     "id": "Soccer \u2014 EPL|401879228",
@@ -8269,7 +8273,8 @@
       "away": 0.3315,
       "method": "Elo + heuristic draw prior (uncalibrated)"
     },
-    "actual": null
+    "actual": "away",
+    "final_score": "2-1"
   },
   {
     "id": "Soccer \u2014 EPL|401879224",
@@ -8291,7 +8296,8 @@
       "away": 0.3315,
       "method": "Elo + heuristic draw prior (uncalibrated)"
     },
-    "actual": null
+    "actual": "away",
+    "final_score": "2-0"
   },
   {
     "id": "Soccer \u2014 LaLiga|401882794",
@@ -8313,7 +8319,8 @@
       "away": 0.3327,
       "method": "Elo + heuristic draw prior (uncalibrated)"
     },
-    "actual": null
+    "actual": "away",
+    "final_score": "5-1"
   },
   {
     "id": "Soccer \u2014 EPL|401878753",
@@ -8335,7 +8342,8 @@
       "away": 0.3219,
       "method": "Elo + heuristic draw prior (uncalibrated)"
     },
-    "actual": null
+    "actual": "draw",
+    "final_score": "2-2"
   },
   {
     "id": "Soccer \u2014 LaLiga|401882795",
@@ -8357,7 +8365,8 @@
       "away": 0.3314,
       "method": "Elo + heuristic draw prior (uncalibrated)"
     },
-    "actual": null
+    "actual": "away",
+    "final_score": "2-1"
   },
   {
     "id": "NFL|401873087",
@@ -8379,7 +8388,8 @@
       "away": 0.3749,
       "method": "Elo baseline (uncalibrated)"
     },
-    "actual": null
+    "actual": "home",
+    "final_score": "9-19"
   },
   {
     "id": "NFL|401873088",
@@ -8401,7 +8411,8 @@
       "away": 0.4218,
       "method": "Elo baseline (uncalibrated)"
     },
-    "actual": null
+    "actual": "away",
+    "final_score": "34-30"
   },
   {
     "id": "NFL|401873089",
@@ -8423,7 +8434,8 @@
       "away": 0.4037,
       "method": "Elo baseline (uncalibrated)"
     },
-    "actual": null
+    "actual": "away",
+    "final_score": "23-12"
   },
   {
     "id": "NFL|401873084",
@@ -8445,7 +8457,8 @@
       "away": 0.3496,
       "method": "Elo baseline (uncalibrated)"
     },
-    "actual": null
+    "actual": "home",
+    "final_score": "14-28"
   },
   {
     "id": "NFL|401873090",
@@ -8467,7 +8480,8 @@
       "away": 0.3496,
       "method": "Elo baseline (uncalibrated)"
     },
-    "actual": null
+    "actual": "home",
+    "final_score": "20-37"
   },
   {
     "id": "NFL|401873085",
@@ -8489,7 +8503,8 @@
       "away": 0.39,
       "method": "Elo baseline (uncalibrated)"
     },
-    "actual": null
+    "actual": "home",
+    "final_score": "23-26"
   },
   {
     "id": "Soccer \u2014 LaLiga|401882788",
