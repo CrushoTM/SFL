@@ -8618,7 +8618,8 @@
       "away": 0.3716,
       "method": "Elo baseline (uncalibrated)"
     },
-    "actual": null
+    "actual": "away",
+    "final_score": "16-13"
   },
   {
     "id": "Soccer \u2014 LaLiga|401882792",
