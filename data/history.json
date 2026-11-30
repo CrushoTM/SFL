@@ -8526,7 +8526,8 @@
       "away": 0.3231,
       "method": "Elo + heuristic draw prior (uncalibrated)"
     },
-    "actual": null
+    "actual": "away",
+    "final_score": "4-2"
   },
   {
     "id": "NFL|401873093",
@@ -8548,7 +8549,8 @@
       "away": 0.3749,
       "method": "Elo baseline (uncalibrated)"
     },
-    "actual": null
+    "actual": "away",
+    "final_score": "35-10"
   },
   {
     "id": "NFL|401873092",
@@ -8570,7 +8572,8 @@
       "away": 0.4943,
       "method": "Elo baseline (uncalibrated)"
     },
-    "actual": null
+    "actual": "away",
+    "final_score": "27-17"
   },
   {
     "id": "NFL|401873091",
@@ -8592,7 +8595,8 @@
       "away": 0.4349,
       "method": "Elo baseline (uncalibrated)"
     },
-    "actual": null
+    "actual": "home",
+    "final_score": "17-20"
   },
   {
     "id": "NFL|401873086",
@@ -9804,6 +9808,50 @@
       "home": 0.5568,
       "draw": 0.0,
       "away": 0.4432,
+      "method": "Elo baseline (uncalibrated)"
+    },
+    "actual": null
+  },
+  {
+    "id": "Soccer \u2014 LaLiga|401882778",
+    "api_id": "401882778",
+    "league": "Soccer \u2014 LaLiga",
+    "date": "2026-12-07T20:00Z",
+    "home": "Sevilla",
+    "away": "M\u00e1laga",
+    "home_id": "243",
+    "away_id": "99",
+    "home_score": 0,
+    "away_score": 0,
+    "state": "pre",
+    "status": "Scheduled",
+    "forecast_created": "2026-11-30T03:31:31.086005+00:00",
+    "probabilities": {
+      "home": 0.4684,
+      "draw": 0.2339,
+      "away": 0.2977,
+      "method": "Elo + heuristic draw prior (uncalibrated)"
+    },
+    "actual": null
+  },
+  {
+    "id": "NFL|401873108",
+    "api_id": "401873108",
+    "league": "NFL",
+    "date": "2026-12-08T01:15Z",
+    "home": "Seattle Seahawks",
+    "away": "Dallas Cowboys",
+    "home_id": "26",
+    "away_id": "6",
+    "home_score": 0,
+    "away_score": 0,
+    "state": "pre",
+    "status": "Scheduled",
+    "forecast_created": "2026-11-30T03:31:31.086005+00:00",
+    "probabilities": {
+      "home": 0.542,
+      "draw": 0.0,
+      "away": 0.458,
       "method": "Elo baseline (uncalibrated)"
     },
     "actual": null
