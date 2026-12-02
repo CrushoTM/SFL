@@ -8687,7 +8687,8 @@
       "away": 0.3087,
       "method": "Elo + heuristic draw prior (uncalibrated)"
     },
-    "actual": null
+    "actual": "home",
+    "final_score": "0-2"
   },
   {
     "id": "Soccer \u2014 LaLiga|401882698",
@@ -10142,6 +10143,226 @@
       "home": 0.4516,
       "draw": 0.2383,
       "away": 0.3101,
+      "method": "Elo + heuristic draw prior (uncalibrated)"
+    },
+    "actual": null
+  },
+  {
+    "id": "Soccer \u2014 UCL|401915283",
+    "api_id": "401915283",
+    "league": "Soccer \u2014 UCL",
+    "date": "2026-12-09T17:45Z",
+    "home": "Real Betis",
+    "away": "Como",
+    "home_id": "244",
+    "away_id": "2572",
+    "home_score": 0,
+    "away_score": 0,
+    "state": "pre",
+    "status": "Scheduled",
+    "forecast_created": "2026-12-02T05:53:45.182303+00:00",
+    "probabilities": {
+      "home": 0.438,
+      "draw": 0.2418,
+      "away": 0.3202,
+      "method": "Elo + heuristic draw prior (uncalibrated)"
+    },
+    "actual": null
+  },
+  {
+    "id": "Soccer \u2014 UCL|401915282",
+    "api_id": "401915282",
+    "league": "Soccer \u2014 UCL",
+    "date": "2026-12-09T17:45Z",
+    "home": "Slovan Bratislava",
+    "away": "Shakhtar Donetsk",
+    "home_id": "521",
+    "away_id": "493",
+    "home_score": 0,
+    "away_score": 0,
+    "state": "pre",
+    "status": "Scheduled",
+    "forecast_created": "2026-12-02T05:53:45.182303+00:00",
+    "probabilities": {
+      "home": 0.4301,
+      "draw": 0.2439,
+      "away": 0.326,
+      "method": "Elo + heuristic draw prior (uncalibrated)"
+    },
+    "actual": null
+  },
+  {
+    "id": "Soccer \u2014 LaLiga|401882849",
+    "api_id": "401882849",
+    "league": "Soccer \u2014 LaLiga",
+    "date": "2026-12-09T19:00Z",
+    "home": "Rayo Vallecano",
+    "away": "Athletic Club",
+    "home_id": "101",
+    "away_id": "93",
+    "home_score": 0,
+    "away_score": 0,
+    "state": "pre",
+    "status": "Scheduled",
+    "forecast_created": "2026-12-02T05:53:45.182303+00:00",
+    "probabilities": {
+      "home": 0.4327,
+      "draw": 0.2432,
+      "away": 0.3241,
+      "method": "Elo + heuristic draw prior (uncalibrated)"
+    },
+    "actual": null
+  },
+  {
+    "id": "Soccer \u2014 UCL|401915367",
+    "api_id": "401915367",
+    "league": "Soccer \u2014 UCL",
+    "date": "2026-12-09T20:00Z",
+    "home": "Arsenal",
+    "away": "Real Madrid",
+    "home_id": "359",
+    "away_id": "86",
+    "home_score": 0,
+    "away_score": 0,
+    "state": "pre",
+    "status": "Scheduled",
+    "forecast_created": "2026-12-02T05:53:45.182303+00:00",
+    "probabilities": {
+      "home": 0.4159,
+      "draw": 0.2476,
+      "away": 0.3364,
+      "method": "Elo + heuristic draw prior (uncalibrated)"
+    },
+    "actual": null
+  },
+  {
+    "id": "Soccer \u2014 UCL|401915368",
+    "api_id": "401915368",
+    "league": "Soccer \u2014 UCL",
+    "date": "2026-12-09T20:00Z",
+    "home": "Borussia Dortmund",
+    "away": "Internazionale",
+    "home_id": "124",
+    "away_id": "110",
+    "home_score": 0,
+    "away_score": 0,
+    "state": "pre",
+    "status": "Scheduled",
+    "forecast_created": "2026-12-02T05:53:45.182303+00:00",
+    "probabilities": {
+      "home": 0.4226,
+      "draw": 0.2459,
+      "away": 0.3315,
+      "method": "Elo + heuristic draw prior (uncalibrated)"
+    },
+    "actual": null
+  },
+  {
+    "id": "Soccer \u2014 UCL|401915281",
+    "api_id": "401915281",
+    "league": "Soccer \u2014 UCL",
+    "date": "2026-12-09T20:00Z",
+    "home": "LASK Linz",
+    "away": "Fenerbahce",
+    "home_id": "4411",
+    "away_id": "436",
+    "home_score": 0,
+    "away_score": 0,
+    "state": "pre",
+    "status": "Scheduled",
+    "forecast_created": "2026-12-02T05:53:45.182303+00:00",
+    "probabilities": {
+      "home": 0.4098,
+      "draw": 0.2493,
+      "away": 0.3409,
+      "method": "Elo + heuristic draw prior (uncalibrated)"
+    },
+    "actual": null
+  },
+  {
+    "id": "Soccer \u2014 UCL|401915370",
+    "api_id": "401915370",
+    "league": "Soccer \u2014 UCL",
+    "date": "2026-12-09T20:00Z",
+    "home": "Lens",
+    "away": "Bodo/Glimt",
+    "home_id": "175",
+    "away_id": "2980",
+    "home_score": 0,
+    "away_score": 0,
+    "state": "pre",
+    "status": "Scheduled",
+    "forecast_created": "2026-12-02T05:53:45.182303+00:00",
+    "probabilities": {
+      "home": 0.4113,
+      "draw": 0.2489,
+      "away": 0.3398,
+      "method": "Elo + heuristic draw prior (uncalibrated)"
+    },
+    "actual": null
+  },
+  {
+    "id": "Soccer \u2014 UCL|401915369",
+    "api_id": "401915369",
+    "league": "Soccer \u2014 UCL",
+    "date": "2026-12-09T20:00Z",
+    "home": "Liverpool",
+    "away": "FC Porto",
+    "home_id": "364",
+    "away_id": "437",
+    "home_score": 0,
+    "away_score": 0,
+    "state": "pre",
+    "status": "Scheduled",
+    "forecast_created": "2026-12-02T05:53:45.182303+00:00",
+    "probabilities": {
+      "home": 0.4371,
+      "draw": 0.2421,
+      "away": 0.3209,
+      "method": "Elo + heuristic draw prior (uncalibrated)"
+    },
+    "actual": null
+  },
+  {
+    "id": "Soccer \u2014 UCL|401915366",
+    "api_id": "401915366",
+    "league": "Soccer \u2014 UCL",
+    "date": "2026-12-09T20:00Z",
+    "home": "PSV Eindhoven",
+    "away": "Atl\u00e9tico Madrid",
+    "home_id": "148",
+    "away_id": "1068",
+    "home_score": 0,
+    "away_score": 0,
+    "state": "pre",
+    "status": "Scheduled",
+    "forecast_created": "2026-12-02T05:53:45.182303+00:00",
+    "probabilities": {
+      "home": 0.4061,
+      "draw": 0.2503,
+      "away": 0.3436,
+      "method": "Elo + heuristic draw prior (uncalibrated)"
+    },
+    "actual": null
+  },
+  {
+    "id": "Soccer \u2014 UCL|401915365",
+    "api_id": "401915365",
+    "league": "Soccer \u2014 UCL",
+    "date": "2026-12-09T20:00Z",
+    "home": "VfB Stuttgart",
+    "away": "Lille",
+    "home_id": "134",
+    "away_id": "166",
+    "home_score": 0,
+    "away_score": 0,
+    "state": "pre",
+    "status": "Scheduled",
+    "forecast_created": "2026-12-02T05:53:45.182303+00:00",
+    "probabilities": {
+      "home": 0.4113,
+      "draw": 0.2489,
+      "away": 0.3398,
       "method": "Elo + heuristic draw prior (uncalibrated)"
     },
     "actual": null
