@@ -9124,7 +9124,8 @@
       "away": 0.317,
       "method": "Elo + heuristic draw prior (uncalibrated)"
     },
-    "actual": null
+    "actual": "draw",
+    "final_score": "1-1"
   },
   {
     "id": "NFL|401873096",
@@ -9146,7 +9147,8 @@
       "away": 0.4536,
       "method": "Elo baseline (uncalibrated)"
     },
-    "actual": null
+    "actual": "away",
+    "final_score": "17-10"
   },
   {
     "id": "Soccer \u2014 LaLiga|401882786",
@@ -10399,6 +10401,28 @@
       "draw": 0.0,
       "away": 0.3922,
       "method": "Elo baseline (uncalibrated)"
+    },
+    "actual": null
+  },
+  {
+    "id": "Soccer \u2014 LaLiga|401882773",
+    "api_id": "401882773",
+    "league": "Soccer \u2014 LaLiga",
+    "date": "2026-12-11T20:00Z",
+    "home": "Elche",
+    "away": "Sevilla",
+    "home_id": "3751",
+    "away_id": "243",
+    "home_score": 0,
+    "away_score": 0,
+    "state": "pre",
+    "status": "Scheduled",
+    "forecast_created": "2026-12-04T06:52:04.290279+00:00",
+    "probabilities": {
+      "home": 0.4066,
+      "draw": 0.2501,
+      "away": 0.3433,
+      "method": "Elo + heuristic draw prior (uncalibrated)"
     },
     "actual": null
   }
