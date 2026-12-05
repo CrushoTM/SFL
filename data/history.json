@@ -9170,7 +9170,8 @@
       "away": 0.3254,
       "method": "Elo + heuristic draw prior (uncalibrated)"
     },
-    "actual": null
+    "actual": "draw",
+    "final_score": "2-2"
   },
   {
     "id": "Soccer \u2014 EPL|401879213",
@@ -10422,6 +10423,182 @@
       "home": 0.4066,
       "draw": 0.2501,
       "away": 0.3433,
+      "method": "Elo + heuristic draw prior (uncalibrated)"
+    },
+    "actual": null
+  },
+  {
+    "id": "Soccer \u2014 LaLiga|401882771",
+    "api_id": "401882771",
+    "league": "Soccer \u2014 LaLiga",
+    "date": "2026-12-12T13:00Z",
+    "home": "Levante",
+    "away": "Alav\u00e9s",
+    "home_id": "1538",
+    "away_id": "96",
+    "home_score": 0,
+    "away_score": 0,
+    "state": "pre",
+    "status": "Scheduled",
+    "forecast_created": "2026-12-05T01:03:40.578741+00:00",
+    "probabilities": {
+      "home": 0.4047,
+      "draw": 0.2506,
+      "away": 0.3447,
+      "method": "Elo + heuristic draw prior (uncalibrated)"
+    },
+    "actual": null
+  },
+  {
+    "id": "Soccer \u2014 EPL|401879206",
+    "api_id": "401879206",
+    "league": "Soccer \u2014 EPL",
+    "date": "2026-12-12T15:00Z",
+    "home": "Fulham",
+    "away": "Brentford",
+    "home_id": "370",
+    "away_id": "337",
+    "home_score": 0,
+    "away_score": 0,
+    "state": "pre",
+    "status": "Scheduled",
+    "forecast_created": "2026-12-05T01:03:40.578741+00:00",
+    "probabilities": {
+      "home": 0.3902,
+      "draw": 0.2545,
+      "away": 0.3553,
+      "method": "Elo + heuristic draw prior (uncalibrated)"
+    },
+    "actual": null
+  },
+  {
+    "id": "Soccer \u2014 EPL|401878744",
+    "api_id": "401878744",
+    "league": "Soccer \u2014 EPL",
+    "date": "2026-12-12T15:00Z",
+    "home": "Ipswich Town",
+    "away": "Newcastle United",
+    "home_id": "373",
+    "away_id": "361",
+    "home_score": 0,
+    "away_score": 0,
+    "state": "pre",
+    "status": "Scheduled",
+    "forecast_created": "2026-12-05T01:03:40.578741+00:00",
+    "probabilities": {
+      "home": 0.3973,
+      "draw": 0.2526,
+      "away": 0.3501,
+      "method": "Elo + heuristic draw prior (uncalibrated)"
+    },
+    "actual": null
+  },
+  {
+    "id": "Soccer \u2014 EPL|401878743",
+    "api_id": "401878743",
+    "league": "Soccer \u2014 EPL",
+    "date": "2026-12-12T15:00Z",
+    "home": "Liverpool",
+    "away": "Leeds United",
+    "home_id": "364",
+    "away_id": "357",
+    "home_score": 0,
+    "away_score": 0,
+    "state": "pre",
+    "status": "Scheduled",
+    "forecast_created": "2026-12-05T01:03:40.578741+00:00",
+    "probabilities": {
+      "home": 0.4415,
+      "draw": 0.2409,
+      "away": 0.3176,
+      "method": "Elo + heuristic draw prior (uncalibrated)"
+    },
+    "actual": null
+  },
+  {
+    "id": "Soccer \u2014 LaLiga|401882767",
+    "api_id": "401882767",
+    "league": "Soccer \u2014 LaLiga",
+    "date": "2026-12-12T15:15Z",
+    "home": "Villarreal",
+    "away": "Rayo Vallecano",
+    "home_id": "102",
+    "away_id": "101",
+    "home_score": 0,
+    "away_score": 0,
+    "state": "pre",
+    "status": "Scheduled",
+    "forecast_created": "2026-12-05T01:03:40.578741+00:00",
+    "probabilities": {
+      "home": 0.4324,
+      "draw": 0.2433,
+      "away": 0.3243,
+      "method": "Elo + heuristic draw prior (uncalibrated)"
+    },
+    "actual": null
+  },
+  {
+    "id": "Soccer \u2014 EPL|401878742",
+    "api_id": "401878742",
+    "league": "Soccer \u2014 EPL",
+    "date": "2026-12-12T17:30Z",
+    "home": "Manchester City",
+    "away": "Chelsea",
+    "home_id": "382",
+    "away_id": "363",
+    "home_score": 0,
+    "away_score": 0,
+    "state": "pre",
+    "status": "Scheduled",
+    "forecast_created": "2026-12-05T01:03:40.578741+00:00",
+    "probabilities": {
+      "home": 0.4459,
+      "draw": 0.2398,
+      "away": 0.3143,
+      "method": "Elo + heuristic draw prior (uncalibrated)"
+    },
+    "actual": null
+  },
+  {
+    "id": "Soccer \u2014 LaLiga|401882770",
+    "api_id": "401882770",
+    "league": "Soccer \u2014 LaLiga",
+    "date": "2026-12-12T17:30Z",
+    "home": "M\u00e1laga",
+    "away": "Barcelona",
+    "home_id": "99",
+    "away_id": "83",
+    "home_score": 0,
+    "away_score": 0,
+    "state": "pre",
+    "status": "Scheduled",
+    "forecast_created": "2026-12-05T01:03:40.578741+00:00",
+    "probabilities": {
+      "home": 0.3902,
+      "draw": 0.2545,
+      "away": 0.3553,
+      "method": "Elo + heuristic draw prior (uncalibrated)"
+    },
+    "actual": null
+  },
+  {
+    "id": "Soccer \u2014 LaLiga|401882775",
+    "api_id": "401882775",
+    "league": "Soccer \u2014 LaLiga",
+    "date": "2026-12-12T20:00Z",
+    "home": "Real Betis",
+    "away": "Racing Santander",
+    "home_id": "244",
+    "away_id": "87",
+    "home_score": 0,
+    "away_score": 0,
+    "state": "pre",
+    "status": "Scheduled",
+    "forecast_created": "2026-12-05T01:03:40.578741+00:00",
+    "probabilities": {
+      "home": 0.4044,
+      "draw": 0.2507,
+      "away": 0.3449,
       "method": "Elo + heuristic draw prior (uncalibrated)"
     },
     "actual": null
