@@ -9791,7 +9791,8 @@
       "away": 0.2935,
       "method": "Elo + heuristic draw prior (uncalibrated)"
     },
-    "actual": null
+    "actual": "away",
+    "final_score": "6-5"
   },
   {
     "id": "Soccer \u2014 MLS|401937600",
@@ -9813,7 +9814,8 @@
       "away": 0.3139,
       "method": "Elo + heuristic draw prior (uncalibrated)"
     },
-    "actual": null
+    "actual": "away",
+    "final_score": "2-0"
   },
   {
     "id": "NFL|401873103",
@@ -9835,7 +9837,8 @@
       "away": 0.4017,
       "method": "Elo baseline (uncalibrated)"
     },
-    "actual": null
+    "actual": "home",
+    "final_score": "10-41"
   },
   {
     "id": "NFL|401873104",
@@ -9857,7 +9860,8 @@
       "away": 0.4962,
       "method": "Elo baseline (uncalibrated)"
     },
-    "actual": null
+    "actual": "home",
+    "final_score": "38-39"
   },
   {
     "id": "NFL|401873106",
@@ -9879,7 +9883,8 @@
       "away": 0.4753,
       "method": "Elo baseline (uncalibrated)"
     },
-    "actual": null
+    "actual": "home",
+    "final_score": "17-30"
   },
   {
     "id": "NFL|401873105",
@@ -9901,7 +9906,8 @@
       "away": 0.4777,
       "method": "Elo baseline (uncalibrated)"
     },
-    "actual": null
+    "actual": "home",
+    "final_score": "24-26"
   },
   {
     "id": "Soccer \u2014 MLS|401937447",
@@ -9923,7 +9929,8 @@
       "away": 0.3067,
       "method": "Elo + heuristic draw prior (uncalibrated)"
     },
-    "actual": null
+    "actual": "home",
+    "final_score": "2-4"
   },
   {
     "id": "NFL|401873107",
@@ -10630,6 +10637,50 @@
     "actual": null
   },
   {
+    "id": "Soccer \u2014 MLS|401938766",
+    "api_id": "401938766",
+    "league": "Soccer \u2014 MLS",
+    "date": "2026-12-12T23:30Z",
+    "home": "New England Revolution",
+    "away": "Charlotte FC",
+    "home_id": "189",
+    "away_id": "21300",
+    "home_score": 0,
+    "away_score": 0,
+    "state": "pre",
+    "status": "Scheduled",
+    "forecast_created": "2026-12-07T03:36:03.588884+00:00",
+    "probabilities": {
+      "home": 0.4217,
+      "draw": 0.2461,
+      "away": 0.3322,
+      "method": "Elo + heuristic draw prior (uncalibrated)"
+    },
+    "actual": null
+  },
+  {
+    "id": "Soccer \u2014 MLS|401938810",
+    "api_id": "401938810",
+    "league": "Soccer \u2014 MLS",
+    "date": "2026-12-13T02:00Z",
+    "home": "Vancouver Whitecaps",
+    "away": "St. Louis CITY SC",
+    "home_id": "9727",
+    "away_id": "21812",
+    "home_score": 0,
+    "away_score": 0,
+    "state": "pre",
+    "status": "Scheduled",
+    "forecast_created": "2026-12-07T03:36:03.588884+00:00",
+    "probabilities": {
+      "home": 0.4439,
+      "draw": 0.2403,
+      "away": 0.3158,
+      "method": "Elo + heuristic draw prior (uncalibrated)"
+    },
+    "actual": null
+  },
+  {
     "id": "Soccer \u2014 LaLiga|401882776",
     "api_id": "401882776",
     "league": "Soccer \u2014 LaLiga",
@@ -11109,6 +11160,72 @@
       "home": 0.5223,
       "draw": 0.0,
       "away": 0.4777,
+      "method": "Elo baseline (uncalibrated)"
+    },
+    "actual": null
+  },
+  {
+    "id": "Soccer \u2014 EPL|401879205",
+    "api_id": "401879205",
+    "league": "Soccer \u2014 EPL",
+    "date": "2026-12-14T20:00Z",
+    "home": "Hull City",
+    "away": "Tottenham Hotspur",
+    "home_id": "306",
+    "away_id": "367",
+    "home_score": 0,
+    "away_score": 0,
+    "state": "pre",
+    "status": "Scheduled",
+    "forecast_created": "2026-12-07T03:36:03.588884+00:00",
+    "probabilities": {
+      "home": 0.4479,
+      "draw": 0.2392,
+      "away": 0.3129,
+      "method": "Elo + heuristic draw prior (uncalibrated)"
+    },
+    "actual": null
+  },
+  {
+    "id": "Soccer \u2014 LaLiga|401882772",
+    "api_id": "401882772",
+    "league": "Soccer \u2014 LaLiga",
+    "date": "2026-12-14T20:00Z",
+    "home": "Espanyol",
+    "away": "Celta Vigo",
+    "home_id": "88",
+    "away_id": "85",
+    "home_score": 0,
+    "away_score": 0,
+    "state": "pre",
+    "status": "Scheduled",
+    "forecast_created": "2026-12-07T03:36:03.588884+00:00",
+    "probabilities": {
+      "home": 0.4574,
+      "draw": 0.2368,
+      "away": 0.3058,
+      "method": "Elo + heuristic draw prior (uncalibrated)"
+    },
+    "actual": null
+  },
+  {
+    "id": "NFL|401873123",
+    "api_id": "401873123",
+    "league": "NFL",
+    "date": "2026-12-15T01:15Z",
+    "home": "Jacksonville Jaguars",
+    "away": "Pittsburgh Steelers",
+    "home_id": "30",
+    "away_id": "23",
+    "home_score": 0,
+    "away_score": 0,
+    "state": "pre",
+    "status": "Scheduled",
+    "forecast_created": "2026-12-07T03:36:03.588884+00:00",
+    "probabilities": {
+      "home": 0.5404,
+      "draw": 0.0,
+      "away": 0.4596,
       "method": "Elo baseline (uncalibrated)"
     },
     "actual": null
