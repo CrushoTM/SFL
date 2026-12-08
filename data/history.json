@@ -9975,7 +9975,8 @@
       "away": 0.2977,
       "method": "Elo + heuristic draw prior (uncalibrated)"
     },
-    "actual": null
+    "actual": "home",
+    "final_score": "1-6"
   },
   {
     "id": "NFL|401873108",
@@ -9997,7 +9998,8 @@
       "away": 0.458,
       "method": "Elo baseline (uncalibrated)"
     },
-    "actual": null
+    "actual": "home",
+    "final_score": "10-36"
   },
   {
     "id": "Soccer \u2014 UCL|401915290",
