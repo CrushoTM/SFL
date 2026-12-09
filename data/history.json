@@ -10228,7 +10228,8 @@
       "away": 0.3202,
       "method": "Elo + heuristic draw prior (uncalibrated)"
     },
-    "actual": null
+    "actual": "draw",
+    "final_score": "0-0"
   },
   {
     "id": "Soccer \u2014 UCL|401915282",
@@ -10250,7 +10251,8 @@
       "away": 0.326,
       "method": "Elo + heuristic draw prior (uncalibrated)"
     },
-    "actual": null
+    "actual": "away",
+    "final_score": "3-0"
   },
   {
     "id": "Soccer \u2014 LaLiga|401882849",
@@ -10272,7 +10274,8 @@
       "away": 0.3241,
       "method": "Elo + heuristic draw prior (uncalibrated)"
     },
-    "actual": null
+    "actual": "away",
+    "final_score": "5-0"
   },
   {
     "id": "Soccer \u2014 UCL|401915367",
