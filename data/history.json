@@ -10021,7 +10021,8 @@
       "away": 0.3232,
       "method": "Elo + heuristic draw prior (uncalibrated)"
     },
-    "actual": null
+    "actual": "home",
+    "final_score": "2-3"
   },
   {
     "id": "Soccer \u2014 UCL|401915372",
@@ -10043,7 +10044,8 @@
       "away": 0.3018,
       "method": "Elo + heuristic draw prior (uncalibrated)"
     },
-    "actual": null
+    "actual": "home",
+    "final_score": "2-4"
   },
   {
     "id": "Soccer \u2014 UCL|401915289",
@@ -10065,7 +10067,8 @@
       "away": 0.3385,
       "method": "Elo + heuristic draw prior (uncalibrated)"
     },
-    "actual": null
+    "actual": "draw",
+    "final_score": "3-3"
   },
   {
     "id": "Soccer \u2014 UCL|401915288",
@@ -10087,7 +10090,8 @@
       "away": 0.3219,
       "method": "Elo + heuristic draw prior (uncalibrated)"
     },
-    "actual": null
+    "actual": "draw",
+    "final_score": "0-0"
   },
   {
     "id": "Soccer \u2014 UCL|401915286",
@@ -10109,7 +10113,8 @@
       "away": 0.3302,
       "method": "Elo + heuristic draw prior (uncalibrated)"
     },
-    "actual": null
+    "actual": "draw",
+    "final_score": "1-1"
   },
   {
     "id": "Soccer \u2014 UCL|401915285",
@@ -10131,7 +10136,8 @@
       "away": 0.3101,
       "method": "Elo + heuristic draw prior (uncalibrated)"
     },
-    "actual": null
+    "actual": "home",
+    "final_score": "1-2"
   },
   {
     "id": "Soccer \u2014 UCL|401915284",
@@ -10153,7 +10159,8 @@
       "away": 0.3219,
       "method": "Elo + heuristic draw prior (uncalibrated)"
     },
-    "actual": null
+    "actual": "away",
+    "final_score": "5-3"
   },
   {
     "id": "Soccer \u2014 UCL|401915371",
@@ -10175,7 +10182,8 @@
       "away": 0.3315,
       "method": "Elo + heuristic draw prior (uncalibrated)"
     },
-    "actual": null
+    "actual": "draw",
+    "final_score": "1-1"
   },
   {
     "id": "Soccer \u2014 UCL|401915287",
@@ -10197,7 +10205,8 @@
       "away": 0.3101,
       "method": "Elo + heuristic draw prior (uncalibrated)"
     },
-    "actual": null
+    "actual": "home",
+    "final_score": "1-2"
   },
   {
     "id": "Soccer \u2014 UCL|401915283",
