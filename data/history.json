@@ -10297,7 +10297,8 @@
       "away": 0.3364,
       "method": "Elo + heuristic draw prior (uncalibrated)"
     },
-    "actual": null
+    "actual": "away",
+    "final_score": "4-2"
   },
   {
     "id": "Soccer \u2014 UCL|401915368",
@@ -10319,7 +10320,8 @@
       "away": 0.3315,
       "method": "Elo + heuristic draw prior (uncalibrated)"
     },
-    "actual": null
+    "actual": "home",
+    "final_score": "1-2"
   },
   {
     "id": "Soccer \u2014 UCL|401915281",
@@ -10341,7 +10343,8 @@
       "away": 0.3409,
       "method": "Elo + heuristic draw prior (uncalibrated)"
     },
-    "actual": null
+    "actual": "draw",
+    "final_score": "2-2"
   },
   {
     "id": "Soccer \u2014 UCL|401915370",
@@ -10363,7 +10366,8 @@
       "away": 0.3398,
       "method": "Elo + heuristic draw prior (uncalibrated)"
     },
-    "actual": null
+    "actual": "home",
+    "final_score": "0-4"
   },
   {
     "id": "Soccer \u2014 UCL|401915369",
@@ -10385,7 +10389,8 @@
       "away": 0.3209,
       "method": "Elo + heuristic draw prior (uncalibrated)"
     },
-    "actual": null
+    "actual": "away",
+    "final_score": "2-1"
   },
   {
     "id": "Soccer \u2014 UCL|401915366",
@@ -10407,7 +10412,8 @@
       "away": 0.3436,
       "method": "Elo + heuristic draw prior (uncalibrated)"
     },
-    "actual": null
+    "actual": "draw",
+    "final_score": "1-1"
   },
   {
     "id": "Soccer \u2014 UCL|401915365",
@@ -10429,7 +10435,8 @@
       "away": 0.3398,
       "method": "Elo + heuristic draw prior (uncalibrated)"
     },
-    "actual": null
+    "actual": "away",
+    "final_score": "1-0"
   },
   {
     "id": "NFL|401873109",
@@ -11241,6 +11248,28 @@
       "home": 0.5404,
       "draw": 0.0,
       "away": 0.4596,
+      "method": "Elo baseline (uncalibrated)"
+    },
+    "actual": null
+  },
+  {
+    "id": "NFL|401873124",
+    "api_id": "401873124",
+    "league": "NFL",
+    "date": "2026-12-18T01:15Z",
+    "home": "Los Angeles Chargers",
+    "away": "San Francisco 49ers",
+    "home_id": "24",
+    "away_id": "25",
+    "home_score": 0,
+    "away_score": 0,
+    "state": "pre",
+    "status": "Scheduled",
+    "forecast_created": "2026-12-10T10:29:21.991989+00:00",
+    "probabilities": {
+      "home": 0.4392,
+      "draw": 0.0,
+      "away": 0.5608,
       "method": "Elo baseline (uncalibrated)"
     },
     "actual": null
