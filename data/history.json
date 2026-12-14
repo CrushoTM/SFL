@@ -11148,7 +11148,8 @@
       "away": 0.3652,
       "method": "Elo baseline (uncalibrated)"
     },
-    "actual": null
+    "actual": "away",
+    "final_score": "41-18"
   },
   {
     "id": "NFL|401873120",
@@ -11170,7 +11171,8 @@
       "away": 0.4013,
       "method": "Elo baseline (uncalibrated)"
     },
-    "actual": null
+    "actual": "home",
+    "final_score": "12-27"
   },
   {
     "id": "NFL|401873121",
@@ -11192,7 +11194,8 @@
       "away": 0.4744,
       "method": "Elo baseline (uncalibrated)"
     },
-    "actual": null
+    "actual": "home",
+    "final_score": "10-38"
   },
   {
     "id": "NFL|401873122",
@@ -11214,7 +11217,8 @@
       "away": 0.4777,
       "method": "Elo baseline (uncalibrated)"
     },
-    "actual": null
+    "actual": "away",
+    "final_score": "40-37"
   },
   {
     "id": "Soccer \u2014 EPL|401879205",
@@ -12026,6 +12030,72 @@
       "home": 0.5792,
       "draw": 0.0,
       "away": 0.4208,
+      "method": "Elo baseline (uncalibrated)"
+    },
+    "actual": null
+  },
+  {
+    "id": "Soccer \u2014 EPL|401879202",
+    "api_id": "401879202",
+    "league": "Soccer \u2014 EPL",
+    "date": "2026-12-21T20:00Z",
+    "home": "Chelsea",
+    "away": "Aston Villa",
+    "home_id": "363",
+    "away_id": "362",
+    "home_score": 0,
+    "away_score": 0,
+    "state": "pre",
+    "status": "Scheduled",
+    "forecast_created": "2026-12-14T14:27:37.698798+00:00",
+    "probabilities": {
+      "home": 0.4255,
+      "draw": 0.2451,
+      "away": 0.3294,
+      "method": "Elo + heuristic draw prior (uncalibrated)"
+    },
+    "actual": null
+  },
+  {
+    "id": "Soccer \u2014 LaLiga|401882765",
+    "api_id": "401882765",
+    "league": "Soccer \u2014 LaLiga",
+    "date": "2026-12-21T20:00Z",
+    "home": "Athletic Club",
+    "away": "Real Betis",
+    "home_id": "93",
+    "away_id": "244",
+    "home_score": 0,
+    "away_score": 0,
+    "state": "pre",
+    "status": "Scheduled",
+    "forecast_created": "2026-12-14T14:27:37.698798+00:00",
+    "probabilities": {
+      "home": 0.445,
+      "draw": 0.24,
+      "away": 0.315,
+      "method": "Elo + heuristic draw prior (uncalibrated)"
+    },
+    "actual": null
+  },
+  {
+    "id": "NFL|401873139",
+    "api_id": "401873139",
+    "league": "NFL",
+    "date": "2026-12-22T01:15Z",
+    "home": "Kansas City Chiefs",
+    "away": "New England Patriots",
+    "home_id": "12",
+    "away_id": "17",
+    "home_score": 0,
+    "away_score": 0,
+    "state": "pre",
+    "status": "Scheduled",
+    "forecast_created": "2026-12-14T14:27:37.698798+00:00",
+    "probabilities": {
+      "home": 0.5745,
+      "draw": 0.0,
+      "away": 0.4255,
       "method": "Elo baseline (uncalibrated)"
     },
     "actual": null
