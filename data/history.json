@@ -11309,7 +11309,8 @@
       "away": 0.5608,
       "method": "Elo baseline (uncalibrated)"
     },
-    "actual": null
+    "actual": "away",
+    "final_score": "31-21"
   },
   {
     "id": "Soccer \u2014 MLS|401938809",
