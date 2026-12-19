@@ -11355,7 +11355,8 @@
       "away": 0.3237,
       "method": "Elo + heuristic draw prior (uncalibrated)"
     },
-    "actual": null
+    "actual": "away",
+    "final_score": "4-1"
   },
   {
     "id": "Soccer \u2014 LaLiga|401882758",
@@ -11377,7 +11378,8 @@
       "away": 0.3018,
       "method": "Elo + heuristic draw prior (uncalibrated)"
     },
-    "actual": null
+    "actual": "home",
+    "final_score": "0-4"
   },
   {
     "id": "Soccer \u2014 EPL|401878740",
@@ -11399,7 +11401,8 @@
       "away": 0.3362,
       "method": "Elo + heuristic draw prior (uncalibrated)"
     },
-    "actual": null
+    "actual": "draw",
+    "final_score": "1-1"
   },
   {
     "id": "Soccer \u2014 EPL|401879201",
@@ -11421,7 +11424,8 @@
       "away": 0.3277,
       "method": "Elo + heuristic draw prior (uncalibrated)"
     },
-    "actual": null
+    "actual": "home",
+    "final_score": "0-3"
   },
   {
     "id": "Soccer \u2014 EPL|401879199",
@@ -11443,7 +11447,8 @@
       "away": 0.325,
       "method": "Elo + heuristic draw prior (uncalibrated)"
     },
-    "actual": null
+    "actual": "home",
+    "final_score": "1-2"
   },
   {
     "id": "Soccer \u2014 LaLiga|401882757",
@@ -11465,7 +11470,8 @@
       "away": 0.3113,
       "method": "Elo + heuristic draw prior (uncalibrated)"
     },
-    "actual": null
+    "actual": "away",
+    "final_score": "2-0"
   },
   {
     "id": "Soccer \u2014 EPL|401879200",
@@ -11487,7 +11493,8 @@
       "away": 0.3245,
       "method": "Elo + heuristic draw prior (uncalibrated)"
     },
-    "actual": null
+    "actual": "home",
+    "final_score": "1-2"
   },
   {
     "id": "Soccer \u2014 LaLiga|401882760",
@@ -11509,7 +11516,8 @@
       "away": 0.3238,
       "method": "Elo + heuristic draw prior (uncalibrated)"
     },
-    "actual": null
+    "actual": "away",
+    "final_score": "3-1"
   },
   {
     "id": "Soccer \u2014 LaLiga|401882762",
