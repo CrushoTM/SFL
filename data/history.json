@@ -11539,7 +11539,8 @@
       "away": 0.2851,
       "method": "Elo + heuristic draw prior (uncalibrated)"
     },
-    "actual": null
+    "actual": "home",
+    "final_score": "0-3"
   },
   {
     "id": "NFL|401873125",
