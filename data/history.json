@@ -11999,7 +11999,8 @@
       "away": 0.4153,
       "method": "Elo baseline (uncalibrated)"
     },
-    "actual": null
+    "actual": "away",
+    "final_score": "35-14"
   },
   {
     "id": "NFL|401873137",
@@ -12021,7 +12022,8 @@
       "away": 0.4593,
       "method": "Elo baseline (uncalibrated)"
     },
-    "actual": null
+    "actual": "away",
+    "final_score": "31-30"
   },
   {
     "id": "NFL|401873136",
@@ -12043,7 +12045,8 @@
       "away": 0.4348,
       "method": "Elo baseline (uncalibrated)"
     },
-    "actual": null
+    "actual": "home",
+    "final_score": "23-30"
   },
   {
     "id": "NFL|401873138",
@@ -12065,7 +12068,8 @@
       "away": 0.4208,
       "method": "Elo baseline (uncalibrated)"
     },
-    "actual": null
+    "actual": "away",
+    "final_score": "27-24"
   },
   {
     "id": "Soccer \u2014 EPL|401879202",
@@ -12679,6 +12683,28 @@
       "home": 0.5407,
       "draw": 0.0,
       "away": 0.4593,
+      "method": "Elo baseline (uncalibrated)"
+    },
+    "actual": null
+  },
+  {
+    "id": "NFL|401873155",
+    "api_id": "401873155",
+    "league": "NFL",
+    "date": "2026-12-29T01:15Z",
+    "home": "Detroit Lions",
+    "away": "New York Giants",
+    "home_id": "8",
+    "away_id": "19",
+    "home_score": 0,
+    "away_score": 0,
+    "state": "pre",
+    "status": "Scheduled",
+    "forecast_created": "2026-12-21T05:52:17.558577+00:00",
+    "probabilities": {
+      "home": 0.6182,
+      "draw": 0.0,
+      "away": 0.3818,
       "method": "Elo baseline (uncalibrated)"
     },
     "actual": null
