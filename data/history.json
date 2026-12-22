@@ -12137,7 +12137,8 @@
       "away": 0.4255,
       "method": "Elo baseline (uncalibrated)"
     },
-    "actual": null
+    "actual": "away",
+    "final_score": "23-20"
   },
   {
     "id": "NFL|401873140",
@@ -12708,6 +12709,72 @@
       "draw": 0.0,
       "away": 0.3818,
       "method": "Elo baseline (uncalibrated)"
+    },
+    "actual": null
+  },
+  {
+    "id": "Soccer \u2014 EPL|401879190",
+    "api_id": "401879190",
+    "league": "Soccer \u2014 EPL",
+    "date": "2026-12-29T19:30Z",
+    "home": "Hull City",
+    "away": "Leeds United",
+    "home_id": "306",
+    "away_id": "357",
+    "home_score": 0,
+    "away_score": 0,
+    "state": "pre",
+    "status": "Scheduled",
+    "forecast_created": "2026-12-22T06:50:07.865745+00:00",
+    "probabilities": {
+      "home": 0.4196,
+      "draw": 0.2467,
+      "away": 0.3337,
+      "method": "Elo + heuristic draw prior (uncalibrated)"
+    },
+    "actual": null
+  },
+  {
+    "id": "Soccer \u2014 EPL|401879186",
+    "api_id": "401879186",
+    "league": "Soccer \u2014 EPL",
+    "date": "2026-12-29T19:30Z",
+    "home": "Tottenham Hotspur",
+    "away": "Brighton & Hove Albion",
+    "home_id": "367",
+    "away_id": "331",
+    "home_score": 0,
+    "away_score": 0,
+    "state": "pre",
+    "status": "Scheduled",
+    "forecast_created": "2026-12-22T06:50:07.865745+00:00",
+    "probabilities": {
+      "home": 0.3881,
+      "draw": 0.2551,
+      "away": 0.3568,
+      "method": "Elo + heuristic draw prior (uncalibrated)"
+    },
+    "actual": null
+  },
+  {
+    "id": "Soccer \u2014 EPL|401879192",
+    "api_id": "401879192",
+    "league": "Soccer \u2014 EPL",
+    "date": "2026-12-29T20:15Z",
+    "home": "Everton",
+    "away": "Manchester City",
+    "home_id": "368",
+    "away_id": "382",
+    "home_score": 0,
+    "away_score": 0,
+    "state": "pre",
+    "status": "Scheduled",
+    "forecast_created": "2026-12-22T06:50:07.865745+00:00",
+    "probabilities": {
+      "home": 0.405,
+      "draw": 0.2506,
+      "away": 0.3445,
+      "method": "Elo + heuristic draw prior (uncalibrated)"
     },
     "actual": null
   }
