@@ -12777,5 +12777,159 @@
       "method": "Elo + heuristic draw prior (uncalibrated)"
     },
     "actual": null
+  },
+  {
+    "id": "Soccer \u2014 EPL|401878730",
+    "api_id": "401878730",
+    "league": "Soccer \u2014 EPL",
+    "date": "2026-12-30T19:30Z",
+    "home": "Coventry City",
+    "away": "Brentford",
+    "home_id": "388",
+    "away_id": "337",
+    "home_score": 0,
+    "away_score": 0,
+    "state": "pre",
+    "status": "Scheduled",
+    "forecast_created": "2026-12-23T02:33:20.716223+00:00",
+    "probabilities": {
+      "home": 0.4121,
+      "draw": 0.2487,
+      "away": 0.3393,
+      "method": "Elo + heuristic draw prior (uncalibrated)"
+    },
+    "actual": null
+  },
+  {
+    "id": "Soccer \u2014 EPL|401879193",
+    "api_id": "401879193",
+    "league": "Soccer \u2014 EPL",
+    "date": "2026-12-30T19:30Z",
+    "home": "Crystal Palace",
+    "away": "AFC Bournemouth",
+    "home_id": "384",
+    "away_id": "349",
+    "home_score": 0,
+    "away_score": 0,
+    "state": "pre",
+    "status": "Scheduled",
+    "forecast_created": "2026-12-23T02:33:20.716223+00:00",
+    "probabilities": {
+      "home": 0.4585,
+      "draw": 0.2365,
+      "away": 0.305,
+      "method": "Elo + heuristic draw prior (uncalibrated)"
+    },
+    "actual": null
+  },
+  {
+    "id": "Soccer \u2014 EPL|401879191",
+    "api_id": "401879191",
+    "league": "Soccer \u2014 EPL",
+    "date": "2026-12-30T19:30Z",
+    "home": "Fulham",
+    "away": "Arsenal",
+    "home_id": "370",
+    "away_id": "359",
+    "home_score": 0,
+    "away_score": 0,
+    "state": "pre",
+    "status": "Scheduled",
+    "forecast_created": "2026-12-23T02:33:20.716223+00:00",
+    "probabilities": {
+      "home": 0.3825,
+      "draw": 0.2566,
+      "away": 0.3609,
+      "method": "Elo + heuristic draw prior (uncalibrated)"
+    },
+    "actual": null
+  },
+  {
+    "id": "Soccer \u2014 EPL|401879188",
+    "api_id": "401879188",
+    "league": "Soccer \u2014 EPL",
+    "date": "2026-12-30T19:30Z",
+    "home": "Manchester United",
+    "away": "Sunderland",
+    "home_id": "360",
+    "away_id": "366",
+    "home_score": 0,
+    "away_score": 0,
+    "state": "pre",
+    "status": "Scheduled",
+    "forecast_created": "2026-12-23T02:33:20.716223+00:00",
+    "probabilities": {
+      "home": 0.4166,
+      "draw": 0.2475,
+      "away": 0.3359,
+      "method": "Elo + heuristic draw prior (uncalibrated)"
+    },
+    "actual": null
+  },
+  {
+    "id": "Soccer \u2014 EPL|401879187",
+    "api_id": "401879187",
+    "league": "Soccer \u2014 EPL",
+    "date": "2026-12-30T19:30Z",
+    "home": "Newcastle United",
+    "away": "Nottingham Forest",
+    "home_id": "361",
+    "away_id": "393",
+    "home_score": 0,
+    "away_score": 0,
+    "state": "pre",
+    "status": "Scheduled",
+    "forecast_created": "2026-12-23T02:33:20.716223+00:00",
+    "probabilities": {
+      "home": 0.4564,
+      "draw": 0.237,
+      "away": 0.3066,
+      "method": "Elo + heuristic draw prior (uncalibrated)"
+    },
+    "actual": null
+  },
+  {
+    "id": "Soccer \u2014 EPL|401879194",
+    "api_id": "401879194",
+    "league": "Soccer \u2014 EPL",
+    "date": "2026-12-30T20:15Z",
+    "home": "Aston Villa",
+    "away": "Liverpool",
+    "home_id": "362",
+    "away_id": "364",
+    "home_score": 0,
+    "away_score": 0,
+    "state": "pre",
+    "status": "Scheduled",
+    "forecast_created": "2026-12-23T02:33:20.716223+00:00",
+    "probabilities": {
+      "home": 0.4636,
+      "draw": 0.2352,
+      "away": 0.3012,
+      "method": "Elo + heuristic draw prior (uncalibrated)"
+    },
+    "actual": null
+  },
+  {
+    "id": "Soccer \u2014 EPL|401879189",
+    "api_id": "401879189",
+    "league": "Soccer \u2014 EPL",
+    "date": "2026-12-30T20:15Z",
+    "home": "Ipswich Town",
+    "away": "Chelsea",
+    "home_id": "373",
+    "away_id": "363",
+    "home_score": 0,
+    "away_score": 0,
+    "state": "pre",
+    "status": "Scheduled",
+    "forecast_created": "2026-12-23T02:33:20.716223+00:00",
+    "probabilities": {
+      "home": 0.414,
+      "draw": 0.2482,
+      "away": 0.3379,
+      "method": "Elo + heuristic draw prior (uncalibrated)"
+    },
+    "actual": null
   }
 ]
