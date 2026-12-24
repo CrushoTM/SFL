@@ -12931,5 +12931,27 @@
       "method": "Elo + heuristic draw prior (uncalibrated)"
     },
     "actual": null
+  },
+  {
+    "id": "NFL|401873156",
+    "api_id": "401873156",
+    "league": "NFL",
+    "date": "2027-01-01T01:15Z",
+    "home": "Cincinnati Bengals",
+    "away": "Baltimore Ravens",
+    "home_id": "4",
+    "away_id": "33",
+    "home_score": 0,
+    "away_score": 0,
+    "state": "pre",
+    "status": "Scheduled",
+    "forecast_created": "2026-12-24T00:29:27.183286+00:00",
+    "probabilities": {
+      "home": 0.5873,
+      "draw": 0.0,
+      "away": 0.4127,
+      "method": "Elo baseline (uncalibrated)"
+    },
+    "actual": null
   }
 ]
