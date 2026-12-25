@@ -12160,7 +12160,8 @@
       "away": 0.4452,
       "method": "Elo baseline (uncalibrated)"
     },
-    "actual": null
+    "actual": "away",
+    "final_score": "17-13"
   },
   {
     "id": "NFL|401873141",
@@ -12951,6 +12952,28 @@
       "draw": 0.0,
       "away": 0.4127,
       "method": "Elo baseline (uncalibrated)"
+    },
+    "actual": null
+  },
+  {
+    "id": "Soccer \u2014 EPL|401879182",
+    "api_id": "401879182",
+    "league": "Soccer \u2014 EPL",
+    "date": "2027-01-01T20:00Z",
+    "home": "Leeds United",
+    "away": "Everton",
+    "home_id": "357",
+    "away_id": "368",
+    "home_score": 0,
+    "away_score": 0,
+    "state": "pre",
+    "status": "Scheduled",
+    "forecast_created": "2026-12-25T06:23:46.540670+00:00",
+    "probabilities": {
+      "home": 0.4646,
+      "draw": 0.2349,
+      "away": 0.3005,
+      "method": "Elo + heuristic draw prior (uncalibrated)"
     },
     "actual": null
   }
