@@ -12183,7 +12183,8 @@
       "away": 0.383,
       "method": "Elo baseline (uncalibrated)"
     },
-    "actual": null
+    "actual": "home",
+    "final_score": "19-21"
   },
   {
     "id": "NFL|401873142",
