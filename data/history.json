@@ -12229,7 +12229,8 @@
       "away": 0.3474,
       "method": "Elo baseline (uncalibrated)"
     },
-    "actual": null
+    "actual": "home",
+    "final_score": "13-20"
   },
   {
     "id": "Soccer \u2014 EPL|401878737",
