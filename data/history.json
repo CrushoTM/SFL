@@ -12666,7 +12666,8 @@
       "away": 0.4417,
       "method": "Elo baseline (uncalibrated)"
     },
-    "actual": null
+    "actual": "home",
+    "final_score": "10-16"
   },
   {
     "id": "NFL|401873153",
@@ -12688,7 +12689,8 @@
       "away": 0.5328,
       "method": "Elo baseline (uncalibrated)"
     },
-    "actual": null
+    "actual": "home",
+    "final_score": "9-20"
   },
   {
     "id": "NFL|401873154",
@@ -12710,7 +12712,8 @@
       "away": 0.4593,
       "method": "Elo baseline (uncalibrated)"
     },
-    "actual": null
+    "actual": "away",
+    "final_score": "30-24"
   },
   {
     "id": "NFL|401873155",
@@ -13698,6 +13701,50 @@
       "home": 0.6044,
       "draw": 0.0,
       "away": 0.3956,
+      "method": "Elo baseline (uncalibrated)"
+    },
+    "actual": null
+  },
+  {
+    "id": "Soccer \u2014 LaLiga|401882756",
+    "api_id": "401882756",
+    "league": "Soccer \u2014 LaLiga",
+    "date": "2027-01-04T20:00Z",
+    "home": "Real Betis",
+    "away": "Alav\u00e9s",
+    "home_id": "244",
+    "away_id": "96",
+    "home_score": 0,
+    "away_score": 0,
+    "state": "pre",
+    "status": "Scheduled",
+    "forecast_created": "2026-12-28T06:54:35.699483+00:00",
+    "probabilities": {
+      "home": 0.4113,
+      "draw": 0.2489,
+      "away": 0.3398,
+      "method": "Elo + heuristic draw prior (uncalibrated)"
+    },
+    "actual": null
+  },
+  {
+    "id": "NFL|401873171",
+    "api_id": "401873171",
+    "league": "NFL",
+    "date": "2027-01-05T01:15Z",
+    "home": "Green Bay Packers",
+    "away": "Houston Texans",
+    "home_id": "9",
+    "away_id": "34",
+    "home_score": 0,
+    "away_score": 0,
+    "state": "pre",
+    "status": "Scheduled",
+    "forecast_created": "2026-12-28T06:54:35.699483+00:00",
+    "probabilities": {
+      "home": 0.5908,
+      "draw": 0.0,
+      "away": 0.4092,
       "method": "Elo baseline (uncalibrated)"
     },
     "actual": null
