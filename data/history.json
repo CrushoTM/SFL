@@ -13748,5 +13748,115 @@
       "method": "Elo baseline (uncalibrated)"
     },
     "actual": null
+  },
+  {
+    "id": "Soccer \u2014 EPL|401879177",
+    "api_id": "401879177",
+    "league": "Soccer \u2014 EPL",
+    "date": "2027-01-05T19:30Z",
+    "home": "Arsenal",
+    "away": "Brentford",
+    "home_id": "359",
+    "away_id": "337",
+    "home_score": 0,
+    "away_score": 0,
+    "state": "pre",
+    "status": "Scheduled",
+    "forecast_created": "2026-12-29T03:03:01.224726+00:00",
+    "probabilities": {
+      "home": 0.4594,
+      "draw": 0.2363,
+      "away": 0.3044,
+      "method": "Elo + heuristic draw prior (uncalibrated)"
+    },
+    "actual": null
+  },
+  {
+    "id": "Soccer \u2014 EPL|401879176",
+    "api_id": "401879176",
+    "league": "Soccer \u2014 EPL",
+    "date": "2027-01-05T19:30Z",
+    "home": "Brighton & Hove Albion",
+    "away": "AFC Bournemouth",
+    "home_id": "331",
+    "away_id": "349",
+    "home_score": 0,
+    "away_score": 0,
+    "state": "pre",
+    "status": "Scheduled",
+    "forecast_created": "2026-12-29T03:03:01.224726+00:00",
+    "probabilities": {
+      "home": 0.4774,
+      "draw": 0.2316,
+      "away": 0.291,
+      "method": "Elo + heuristic draw prior (uncalibrated)"
+    },
+    "actual": null
+  },
+  {
+    "id": "Soccer \u2014 EPL|401879174",
+    "api_id": "401879174",
+    "league": "Soccer \u2014 EPL",
+    "date": "2027-01-05T19:30Z",
+    "home": "Everton",
+    "away": "Aston Villa",
+    "home_id": "368",
+    "away_id": "362",
+    "home_score": 0,
+    "away_score": 0,
+    "state": "pre",
+    "status": "Scheduled",
+    "forecast_created": "2026-12-29T03:03:01.224726+00:00",
+    "probabilities": {
+      "home": 0.3813,
+      "draw": 0.2569,
+      "away": 0.3618,
+      "method": "Elo + heuristic draw prior (uncalibrated)"
+    },
+    "actual": null
+  },
+  {
+    "id": "Soccer \u2014 EPL|401879169",
+    "api_id": "401879169",
+    "league": "Soccer \u2014 EPL",
+    "date": "2027-01-05T19:30Z",
+    "home": "Nottingham Forest",
+    "away": "Hull City",
+    "home_id": "393",
+    "away_id": "306",
+    "home_score": 0,
+    "away_score": 0,
+    "state": "pre",
+    "status": "Scheduled",
+    "forecast_created": "2026-12-29T03:03:01.224726+00:00",
+    "probabilities": {
+      "home": 0.4409,
+      "draw": 0.2411,
+      "away": 0.318,
+      "method": "Elo + heuristic draw prior (uncalibrated)"
+    },
+    "actual": null
+  },
+  {
+    "id": "Soccer \u2014 EPL|401878727",
+    "api_id": "401878727",
+    "league": "Soccer \u2014 EPL",
+    "date": "2027-01-05T20:15Z",
+    "home": "Sunderland",
+    "away": "Liverpool",
+    "home_id": "366",
+    "away_id": "364",
+    "home_score": 0,
+    "away_score": 0,
+    "state": "pre",
+    "status": "Scheduled",
+    "forecast_created": "2026-12-29T03:03:01.224726+00:00",
+    "probabilities": {
+      "home": 0.435,
+      "draw": 0.2426,
+      "away": 0.3224,
+      "method": "Elo + heuristic draw prior (uncalibrated)"
+    },
+    "actual": null
   }
 ]
