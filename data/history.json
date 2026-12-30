@@ -12758,7 +12758,8 @@
       "away": 0.3337,
       "method": "Elo + heuristic draw prior (uncalibrated)"
     },
-    "actual": null
+    "actual": "away",
+    "final_score": "5-0"
   },
   {
     "id": "Soccer \u2014 EPL|401879186",
@@ -12780,7 +12781,8 @@
       "away": 0.3568,
       "method": "Elo + heuristic draw prior (uncalibrated)"
     },
-    "actual": null
+    "actual": "draw",
+    "final_score": "1-1"
   },
   {
     "id": "Soccer \u2014 EPL|401879192",
@@ -12802,7 +12804,8 @@
       "away": 0.3445,
       "method": "Elo + heuristic draw prior (uncalibrated)"
     },
-    "actual": null
+    "actual": "draw",
+    "final_score": "0-0"
   },
   {
     "id": "Soccer \u2014 EPL|401878730",
@@ -13856,6 +13859,94 @@
       "home": 0.435,
       "draw": 0.2426,
       "away": 0.3224,
+      "method": "Elo + heuristic draw prior (uncalibrated)"
+    },
+    "actual": null
+  },
+  {
+    "id": "Soccer \u2014 EPL|401879175",
+    "api_id": "401879175",
+    "league": "Soccer \u2014 EPL",
+    "date": "2027-01-06T19:30Z",
+    "home": "Crystal Palace",
+    "away": "Chelsea",
+    "home_id": "384",
+    "away_id": "363",
+    "home_score": 0,
+    "away_score": 0,
+    "state": "pre",
+    "status": "Scheduled",
+    "forecast_created": "2026-12-30T02:46:39.270785+00:00",
+    "probabilities": {
+      "home": 0.4321,
+      "draw": 0.2434,
+      "away": 0.3245,
+      "method": "Elo + heuristic draw prior (uncalibrated)"
+    },
+    "actual": null
+  },
+  {
+    "id": "Soccer \u2014 EPL|401879173",
+    "api_id": "401879173",
+    "league": "Soccer \u2014 EPL",
+    "date": "2027-01-06T19:30Z",
+    "home": "Fulham",
+    "away": "Tottenham Hotspur",
+    "home_id": "370",
+    "away_id": "367",
+    "home_score": 0,
+    "away_score": 0,
+    "state": "pre",
+    "status": "Scheduled",
+    "forecast_created": "2026-12-30T02:46:39.270785+00:00",
+    "probabilities": {
+      "home": 0.4011,
+      "draw": 0.2516,
+      "away": 0.3473,
+      "method": "Elo + heuristic draw prior (uncalibrated)"
+    },
+    "actual": null
+  },
+  {
+    "id": "Soccer \u2014 EPL|401879172",
+    "api_id": "401879172",
+    "league": "Soccer \u2014 EPL",
+    "date": "2027-01-06T19:30Z",
+    "home": "Ipswich Town",
+    "away": "Coventry City",
+    "home_id": "373",
+    "away_id": "388",
+    "home_score": 0,
+    "away_score": 0,
+    "state": "pre",
+    "status": "Scheduled",
+    "forecast_created": "2026-12-30T02:46:39.270785+00:00",
+    "probabilities": {
+      "home": 0.43,
+      "draw": 0.2439,
+      "away": 0.3261,
+      "method": "Elo + heuristic draw prior (uncalibrated)"
+    },
+    "actual": null
+  },
+  {
+    "id": "Soccer \u2014 EPL|401879171",
+    "api_id": "401879171",
+    "league": "Soccer \u2014 EPL",
+    "date": "2027-01-06T20:15Z",
+    "home": "Leeds United",
+    "away": "Manchester City",
+    "home_id": "357",
+    "away_id": "382",
+    "home_score": 0,
+    "away_score": 0,
+    "state": "pre",
+    "status": "Scheduled",
+    "forecast_created": "2026-12-30T02:46:39.270785+00:00",
+    "probabilities": {
+      "home": 0.4327,
+      "draw": 0.2432,
+      "away": 0.3241,
       "method": "Elo + heuristic draw prior (uncalibrated)"
     },
     "actual": null
