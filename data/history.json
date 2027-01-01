@@ -12988,7 +12988,8 @@
       "away": 0.4127,
       "method": "Elo baseline (uncalibrated)"
     },
-    "actual": null
+    "actual": "home",
+    "final_score": "30-37"
   },
   {
     "id": "Soccer \u2014 EPL|401879182",
@@ -13976,6 +13977,28 @@
       "home": 0.4439,
       "draw": 0.2403,
       "away": 0.3159,
+      "method": "Elo + heuristic draw prior (uncalibrated)"
+    },
+    "actual": null
+  },
+  {
+    "id": "Soccer \u2014 LaLiga|401882742",
+    "api_id": "401882742",
+    "league": "Soccer \u2014 LaLiga",
+    "date": "2027-01-08T20:00Z",
+    "home": "Elche",
+    "away": "Getafe",
+    "home_id": "3751",
+    "away_id": "2922",
+    "home_score": 0,
+    "away_score": 0,
+    "state": "pre",
+    "status": "Scheduled",
+    "forecast_created": "2027-01-01T07:12:05.026876+00:00",
+    "probabilities": {
+      "home": 0.4113,
+      "draw": 0.2489,
+      "away": 0.3398,
       "method": "Elo + heuristic draw prior (uncalibrated)"
     },
     "actual": null
