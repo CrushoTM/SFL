@@ -13034,7 +13034,8 @@
       "away": 0.3061,
       "method": "Elo + heuristic draw prior (uncalibrated)"
     },
-    "actual": null
+    "actual": "home",
+    "final_score": "2-4"
   },
   {
     "id": "Soccer \u2014 LaLiga|401882750",
@@ -13056,7 +13057,8 @@
       "away": 0.3284,
       "method": "Elo + heuristic draw prior (uncalibrated)"
     },
-    "actual": null
+    "actual": "away",
+    "final_score": "2-1"
   },
   {
     "id": "Soccer \u2014 EPL|401879185",
